@@ -2,7 +2,7 @@
 
 > **Subject:** Mobile Application Development
 > **Framework:** Flutter (Dart)
-> **Status:** 🚧 In Progress
+> **Status:** In Progress
 
 ---
 
@@ -12,35 +12,35 @@ LifeVault is a personal life management mobile application built with Flutter. I
 
 ---
 
-## Completed Screens ✅
+## Completed Screens 
 
-### 1. Login Screen — `login.dart`
+### 1. Login Screen `login.dart`
 - Email and password input fields
 - Login button
 - "Continue with Google" option
 - Link to the Signup screen
 
-### 2. Signup Screen — `signup.dart`
+### 2. Signup Screen `signup.dart`
 - Email, password, and confirm password fields
 - Sign Up button
 - "Continue with Google" option
 - Link to the Login screen
 
-### 3. Home Screen — `home.dart`
+### 3. Home Screen `home.dart`
 - App header with logo and notification icon
 - Welcome banner with gradient card
-- Overview stats grid — Documents, Notes, Expenses, Reminders
-- Quick Access cards — My Notes, Documents, My Expenses, Reminders
+- Overview stats grid Documents, Notes, Expenses, Reminders
+- Quick Access cards My Notes, Documents, My Expenses, Reminders
 - Recent Activity list
 - Upcoming Reminders section
 - Bottom Navigation Bar (Home, Search, Saved, Settings)
 
-### 4. Profile Screen — `profile.dart` & `main.dart`
+### 4. Profile Screen `profile.dart` & `main.dart`
 - Profile header with avatar, name, email, and member badge
 - Edit Profile button
-- Overview stats — Documents, Notes, Saved
+- Overview stats Documents, Notes, Saved
 - Personal Information section (Name, Email, Phone, Member Since)
-- Settings & Preferences — Notifications, Privacy, Appearance, Help
+- Settings & Preferences Notifications, Privacy, Appearance, Help
 - Log Out button
 - Bottom Navigation Bar
 
@@ -105,4 +105,4 @@ flutter run
 
 ---
 
-*LifeVault — Version 1.0.0*
+*LifeVault Version 1.0.0*
