@@ -4,14 +4,6 @@
 
 LifeVault is a cross-platform Flutter application for organizing personal notes, documents, tasks, reminders, finances, and memories in one place. Choose a private, on-device vault or configure Firebase to sync encrypted vault data across devices.
 
-| Project detail | Information |
-| --- | --- |
-| **Project** | LifeVault |
-| **Developer** | Soha Muzammil |
-| **Version** | 1.3.0 |
-| **Technology** | Flutter · Dart |
-| **Academic context** | Mobile Development project |
-
 > **Mobile Development coursework:** Under my instructor's guidance, I applied course assignments directly to LifeVault rather than completing them as separate exercises. The project brings these practical exercises together in a complete mobile application.
 
 ## Contents
@@ -104,7 +96,7 @@ To run on the connected or default device, use `flutter run` without `-d <device
 dart format lib test
 ```
 
-The Android and iOS platform folders are included. If the platform runners are missing and need to be regenerated, run `python tools/bootstrap.py`. The script refuses to overwrite existing platform folders; run `flutter pub get` afterward.
+The current checkout includes iOS and web platform folders; an Android runner is not present. `tools/bootstrap.py` can generate Android and iOS runners for a fresh checkout, but refuses to run if either platform folder already exists. Native platform support must be configured and tested before building for Android.
 
 The web target is best treated as a UI preview. Camera capture, OCR, biometrics, and local file operations depend on native platform support and require device-specific testing.
 
